@@ -1,0 +1,23 @@
+.card-container {
+  margin: 0 auto;
+  width: 800px
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between;
+}
+
+.card {
+  width: 200px;
+  background-color: white;
+  box-shadow: 1px 1px rgb(247, 243, 243);
+  border: 2px solid whitesmoke;
+  text-align: center;
+  padding: 20px;
+}
+
+.card img {
+  width: 150px;
+  object-fit: cover;
+}

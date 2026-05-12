@@ -1,0 +1,14 @@
+.footer {
+  background-color: black;
+  padding: 60px;
+}
+
+.links {
+  text-align: center
+}
+
+.footer a {
+  font-size: 30px;
+  color: rgb(158, 158, 236);
+  padding: 10px;
+}
